@@ -22,3 +22,8 @@ The hybrid used 80% fewer LLM calls and about 79% lower API cost on the evaluati
 
 ## Limitations
 The F1 scores are for a stratified 90-comment sample, not the full dataset. No significance test or verified actual visits are claimed. This portfolio documents my contribution; implementation is in the team repository.
+
+## Detailed portfolio evidence
+![Classifier comparison](assets/classifier-comparison.svg)
+
+[Data preprocessing, annotation and service validation](docs/methodology.md)
