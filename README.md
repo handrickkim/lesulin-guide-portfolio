@@ -1,1 +1,24 @@
-# Lesulin Guide
+# Lesulin Guide — Restaurant Visit-Mention Analysis
+
+Fall 2026 | Undergraduate capstone | Six-member team
+
+[Team repository](https://github.com/dlwogud/lesulin-guide) · [Live service](https://lesulin-guide.vercel.app/)
+
+## My contributions
+- Led the three-member annotation team, personally labeling 30 of 90 held-out comments and reviewing all 90 labels for quality and consistency.
+- Cleaned, filtered and place-verified restaurant and comment data using Kakao Local API; resolved seven duplicate restaurant pairs.
+- Reviewed the live service for location, address, data and usability issues and provided feedback to developers.
+
+## Team methodology
+The team linked restaurants featured by food YouTubers to comments mentioning visits. The dataset contained 273,863 unique comments and 1,505 restaurants. A hybrid classifier routes ambiguous comments to an LLM while retaining rule-based decisions otherwise. The 90-comment held-out evaluation was separate from 196 development comments.
+
+| Method | Precision | Recall | F1 |
+|---|---:|---:|---:|
+| Rules | 85.1% | 95.2% | 89.9% |
+| LLM-only | 97.1% | 81.0% | 88.3% |
+| Hybrid | 92.9% | 92.9% | 92.9% |
+
+The hybrid used 80% fewer LLM calls and about 79% lower API cost on the evaluation sample. It was applied to 16 restaurants. These are team results, not individual model development claims.
+
+## Limitations
+The F1 scores are for a stratified 90-comment sample, not the full dataset. No significance test or verified actual visits are claimed. This portfolio documents my contribution; implementation is in the team repository.
