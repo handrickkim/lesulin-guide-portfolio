@@ -4,6 +4,9 @@ Fall 2026 | Undergraduate capstone | Six-member team
 
 [Team repository](https://github.com/dlwogud/lesulin-guide) · [Live service](https://lesulin-guide.vercel.app/)
 
+## Portfolio highlights
+Data annotation leadership, data cleaning and entity resolution, ground-truth quality assurance, and manual service validation. The team hybrid classifier achieved F1 92.9% on a stratified 90-comment evaluation sample, with 80% fewer LLM calls and approximately 79% lower API cost versus LLM-only. These are team evaluation results, not individual model-development claims.
+
 ## My contributions
 - Led the three-member annotation team, personally labeling 30 of 90 held-out comments and reviewing all 90 labels for quality and consistency.
 - Cleaned, filtered and place-verified restaurant and comment data using Kakao Local API; resolved seven duplicate restaurant pairs.
